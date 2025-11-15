@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Judul Web</title>
+  <style>
+    /* STYLE DASAR */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+    a {
+      text-decoration: none;
+      color: #fff;
+    }
+
+    /* HEADER */
+    header {
+      background-color: #2ecc71;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+    }
+    header h1 {
+      font-size: 18px;
+      margin: 0;
+    }
+    nav a {
+      margin-left: 20px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      background-image: url(jokopi.jpg);
+      background-size: cover;
+      height: 60vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+    .hero a {
+      background-color: #27ae60;
+      padding: 10px 25px;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    .hero a:hover {
+      background-color: #219150;
+    }
+
+    /* SECTION */
+    section {
+      padding: 50px 80px;
+      text-align: center;
+    }
+    section h2 {
+      color: #27ae60;
+      margin-bottom: 20px;
+    }
+
+    /* VISI & MISI */
+    .visi-misi {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 30px;
+    }
+    .box {
+      background: white;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      padding: 20px;
+      width: 40%;
+      text-align: left;
+    }
+    .box h3 {
+      color: #27ae60;
+    }
+
+    /* KONTAK */
+    .kontak {
+      background-color: #eaf7ec;
+    }
+    form {
+      max-width: 500px;
+      margin: auto;
+      text-align: left;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      width: 100%;
+      background-color: #27ae60;
+      color: white;
+      border: none;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #219150;
+    }
+
+    /* ====== LAYANAN ====== */
+    .layanan-box {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+    .layanan-item {
+      background: white;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      padding: 20px;
+      width: 40%;
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+      background-color: #2ecc71;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+      font-size: 14px;
+    }
+    footer a {
+      color: white;
+      margin: 0 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>JUDUL WEB</h1>
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#kontak">Kontak</a>
+      <a href="#layanan">Layanan</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h2>Selamat Datang di Website Saya</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia, voluptas.</p>
+    <a href="#layanan">Lihat Layanan</a>
+  </section>
+
+  <!-- TENTANG KAMI -->
+  <section id="tentang">
+    <h2>Tentang Kami</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum quas voluptatibus eligendi suscipit iure similique nemo soluta totam!</p>
+
+    <div class="visi-misi">
+      <div class="box">
+        <h3>Visi</h3>
+        <ul>
+          <li>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</li>
+          <li>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</li>
+          <li>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</li>
+        </ul>
+      </div>
+
+      <div class="box">
+        <h3>Misi</h3>
+        <ul>
+          <li>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</li>
+          <li>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</li>
+          <li>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAK KAMI -->
+  <section class="kontak" id="kontak">
+    <h2>Kontak Kami</h2>
+    <p>Jika Anda memiliki pertanyaan, saran, atau ingin bekerja sama dengan kami, silakan hubungi melalui form berikut:</p>
+
+    <form>
+      <input type="text" placeholder="Nama Lengkap">
+      <input type="email" placeholder="Email">
+      <textarea rows="4" placeholder="Tulis pesan Anda..."></textarea>
+      <button type="submit">Kirim Pesan</button>
+    </form>
+  </section>
+
+  <!-- LAYANAN KAMI -->
+  <section id="layanan">
+    <h2>Layanan Kami</h2>
+    <p>Kami menyediakan berbagai layanan profesional untuk mendukung kebutuhan Anda.</p>
+
+    <div class="layanan-box">
+      <div class="layanan-item">
+        <h3>Lorem Ipsum</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate corporis labore fugiat odit tempora dolorem dicta eligendi.</p>
+      </div>
+
+      <div class="layanan-item">
+        <h3>Lorem Ipsum</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate corporis labore fugiat odit tempora dolorem dicta eligendi.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 JUDUL WEB. All rights reserved.</p>
+    <p>
+      <a href="#">Facebook</a> |
+      <a href="#">Instagram</a> |
+      <a href="#">Twitter</a>
+    </p>
+  </footer>
+
+</body>
+</html>

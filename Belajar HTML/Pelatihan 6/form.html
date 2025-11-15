@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend>Jenis-Jenis Form</legend>
+            <!-- 1. Input text -->
+             <label for="nama">Nama Depan:</label>
+             <input
+             type="text"
+             id="nama"
+             name="nama"
+             placeholder="Masukkan nama depan"
+             />
+             <br />
+             <br />
+
+             <!-- 2. Input Pasword -->
+              <label for="pasword">Pasword:</label>
+              <input
+              type="pasword"
+              id="pasword"
+              name="pasword"
+              placeholder="Masukkan pasword"
+              />
+              <br />
+              <br />
+
+              <!-- 3. Input Email -->
+               <label for="Email">Email:</label>
+               <input
+               type="email"
+               id="email"
+               name="email"
+               placeholder="Masukkan email"
+               />
+               <br />
+               <br />
+
+               <!-- 4. Input Nomor Telepone -->
+                <label for="nomor telepon">Nomor Telepon:</label>
+                <input
+                type="tel"
+                id="nomor telepon"
+                name="nomor telepon"
+                placeholder="Masukkan nomor telepon"
+                />
+                <br />
+                <br />
+
+                <!-- 5. Input number -->
+              <label for="usia">Usia:</label>
+              <input
+              type="number"
+              id="usia"
+              name="usia"
+              min="1"
+              max="100"
+              placeholder="Masukkan usia"
+              />
+              <br />
+              <br />
+
+              <!-- 6. Input URL -->
+               <label for="url">URL:</label>
+               <input
+               type="url"
+               id="url"
+               name="url"
+               placeholder="https://contoh.com"
+               />
+               <br />
+               <br />
+
+                  <!-- 7. Input Search -->
+                   <label for="search">Cari:</label>
+                   <input
+                   type="search"
+                   id="search"
+                   name="search"
+                   placeholder="Ketik kata kunci"
+                   />
+                   <br />
+                   <br />
+
+                   <!-- 8. Input Date -->
+                    <label for="date">Pilih tanggal:</label>
+                    <input type="date" id="date" name="date" />
+                    <br /><br />
+
+                    <!-- 9. Input datetime-local -->
+                     <label for="datetime">Pilih tanggal dan waktu:</label>
+                     <input type="datetime-local" id="datetime" name="datetime" />
+                     <br /><br />
+
+                     <!-- 10. Input month -->
+                      <label for="month">Pilih bulan:</label>
+                      <input type="month" id="month" name="month" />
+                      <br /><br />
+
+
+                     <!-- 11. Input week -->
+                      <label for="week">Pilih minggu:</label>
+                      <input type="week" id="week" name="week" />
+                      <br /><br />
+
+
+                     <!-- 12. Input time -->
+                      <label for="time">Pilih waktu:</label>
+                      <input type="time" id="time" name="time" />
+                      <br /><br />
+
+                      <!-- 13. Input radio -->
+                       <p>Jenis Kelamin:</p>
+                       <input type="radio" id="male" name="gender" value="laki-laki" />
+                       <label for="male">Laki-laki</label><br />
+                       <input type="radio" id="female" name="gender" value="perempuan" />
+                       <label for="female">Perempuan</label><br />
+
+                       <!-- 14. Input checkbox -->
+                        <p>Hobi:</p>
+                        <input type="checkbox" id="reading" name="hobi" value="membaca" />
+                        <label for="reading">Membaca</label><br />
+                        <input type="checkbox" id="sports" name="hobi" value="olahraga" />
+                        <label for="sports">Olahraga</label><br />
+                        <input type="checkbox" id="music" name="hobi" value="musik" />
+                        <label for="music">Musik</label><br />
+
+                        <!-- 15. Input range -->
+                         <label for="nilai">Nilai 0-100:</label>
+                         <input type="range" id="nilai" name="nilai" min="0" max="100" />
+                         <br /><br />
+
+                         <!-- 16. Input color -->
+                          <label for="warna">Pilih warna:</label>
+                          <input type="color" id="warna" name="warna" /><br /><br />
+                        
+                        <!-- 17. Input file -->
+                         <label for="file">Pilih File:</label>
+                         <input type="file" id="file" name="file" /><br /><br />
+
+                        <!-- 18. Text Area -->
+                         <label for="pesan">Pesan:</label>
+                         <textarea
+                         id="pesan"
+                         name="pesan"
+                         rows="4"
+                         cols="50"
+                         placeholder="Berikan Pesan"
+                         ></textarea>
+                         <br />
+
+                        <!-- 19. Select Dropdown -->
+                         <label for="country">Pilih:</label>
+                         <select id="country" name="country">
+                            <option value="Indonesia">Indonesia</option>
+                            <option value="jepang">Jepang</option>
+                            <option value="amerika">Amerika</option></select>
+                        <br />
+
+                        <!-- 20. Input hidden -->
+                         <input type="hidden" id="hidden" name="hidden" value="12345" /><br />
+
+                        <!-- 21. Input button -->
+                         <input
+                         type="button"
+                         value="klik saya"
+                         onclick="alert('Hello, Aku Muhammad Lutfi Alfaruq')"
+                         ><br />
+
+                        <!-- 22 -->
+                         <input type="reset" value="Reset" /> <br />
+                         <input type="submit" value="Submit">
+        </fieldset>
+    </form>
+</body>
+</html>

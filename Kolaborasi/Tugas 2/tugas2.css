@@ -1,0 +1,369 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Forum&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Times New Roman', serif;
+}
+
+/* BACKGROUND UMUM */
+body {
+  color: #3b2f1c;
+  background-color: #f8f6f3;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 90px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 35px;
+  border-radius: 10px;
+}
+
+.logo h1 {
+  font-size: 30px;
+  color: #3a2a1b;
+  font-style: italic;
+}
+
+nav ul {
+  display: flex;
+  gap: 60px;
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #2f2414;
+  font-size: 20px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: red;
+  transform: scale(1.1);
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; 
+  padding-top: 100px;
+  background-image: url(asset/WhatsApp\ Image\ 2025-11-01\ at\ 11.28.16.jpeg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+
+.hero::before {
+  content: "0";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 0;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 75%;
+  max-width: 1300px;
+  position: relative;
+  z-index: 1; /* di atas overlay */
+}
+
+/* Gambar jam di kiri */
+.image-container img {
+  width: 300px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: none;
+}
+
+/* Tulisan di kanan */
+.text-container {
+  color: #fff;
+  max-width: 500px;
+  margin-left: 50px;
+}
+
+.text-container h2 {
+  font-size: 3rem;
+  line-height: 1.2;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.text-container h2 span {
+  color: #f3f2ed; 
+}
+
+.text-container p {
+  font-size: 1.3rem;
+  line-height: 1.6;
+  margin-top: 15px;
+  color: #f0f0f0;
+}
+
+/* ABOUT SECTION */
+.about {
+  background-color: rgba(255, 255, 255, 0.9);
+  min-height: 100vh; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 0; 
+  margin: 0;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  width: 85%;
+  max-width: 1300px;
+  margin: auto;
+}
+
+.about-image img {
+  width: 450px;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.about-text {
+  max-width: 600px;
+}
+
+ .about-text h1 {
+  font-size: 48px;
+  color: #3b2f1c;
+  margin-bottom: 20px;
+  font-family: 'Forum', serif;
+}
+
+.about-text p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #2f2414;
+}
+
+/* MENU SECTION */
+#menu {
+  padding: 30px 0 60px 0; 
+  background-color: #f8f6f3;
+  text-align: center;
+  margin-top: 0;
+}
+
+.section-title {
+  font-size: 42px;
+  margin-bottom: 40px;
+  color: #3b2f1c;
+  font-family: 'Forum', serif;
+  text-align: center;
+}
+
+.menu-desc {
+  font-size: 18px;
+  color: #5c4b3b;
+  margin-bottom: 40px; 
+  font-family: 'DM Sans', sans-serif;
+  text-align: center;
+}
+
+.service-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.card {
+  width: 360px;
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1c1c1c;
+}
+
+.card a {
+  text-decoration: none;
+  color: #4a3ff3;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.card a:hover {
+  color: #2a20b8;
+  text-decoration: underline;
+}
+
+/* CLIENT SECTION */
+.client {
+  background-color: #f1efed;
+  padding: 50px 0; 
+  margin-top: 0;
+}
+
+.client_grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+  width: 85%;
+  margin-inline: auto;
+}
+
+.client_card {
+  padding: 2rem;
+  background-color: #f7f4f2;
+  border-radius: 2rem;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.client_card img {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.client_card h2 {
+  color: #3b2f1c;
+  margin-bottom: 10px;
+}
+
+.client_card p {
+  font-size: 15px;
+  color: #2f2414;
+  line-height: 1.6;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #736854;
+  color: #0c0c0c;
+  padding: 35px 60px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  border-bottom: 1px solid #080807;
+  padding-bottom: 30px;
+}
+
+.footer-section h4,
+.footer-newsletter h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin: 8px 0;
+}
+
+.footer-section ul li a {
+  color: #1e1e1f;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+  color: #141313;
+}
+
+.footer-newsletter p {
+  color: #090909;
+  margin-bottom: 15px;
+}
+
+.footer-newsletter form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.footer-newsletter input {
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: none;
+  width: 200px;
+}
+
+.footer-newsletter button {
+  background-color: #bead8f;
+  color: #0c0b0b;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.footer-newsletter button:hover {
+  background-color: #b8ad8a;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #101010;
+}
